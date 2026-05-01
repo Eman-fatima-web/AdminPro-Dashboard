@@ -1,0 +1,35 @@
+<div id="userModal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
+  <div class="w-full max-w-lg bg-white dark:bg-gray-900 rounded-2xl p-6 border border-gray-200 dark:border-gray-800">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-2xl font-bold">Add New User</h2>
+      <button data-close-modal="userModal" class="text-xl">✕</button>
+    </div>
+
+    <form class="space-y-4">
+      <div>
+        <label class="block mb-2 text-sm font-medium">Full Name</label>
+        <input type="text" placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none focus:ring-2 focus:ring-indigo-500">
+      </div>
+
+      <div>
+        <label class="block mb-2 text-sm font-medium">Email</label>
+        <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none focus:ring-2 focus:ring-indigo-500">
+      </div>
+
+      <div>
+          <label for="user-status" class="block mb-2 text-sm font-medium">Status</label>
+          <select id="user-status" name="status" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="" disabled selected>Select Status</option>
+            <option value="Active">Active</option>
+            <option value="Pending">Pending</option>
+            <option value="Inactive">Inactive</option>
+          </select>
+      </div>
+
+      <div class="flex gap-3 justify-end pt-2">
+        <button type="button" data-close-modal="userModal" class="px-4 py-2 rounded-lg bg-gray-200 dark:bg-gray-700">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded-lg bg-indigo-600 text-white">Save</button>
+      </div>
+    </form>
+  </div>
+</div>

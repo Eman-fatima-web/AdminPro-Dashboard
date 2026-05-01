@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { overflow-x: hidden; max-width: 100vw; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    .dark ::-webkit-scrollbar-thumb { background: #475569; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    .dark ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+  </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-950 text-gray-900 dark:text-gray-100 overflow-x-hidden">
+  <div class="min-h-screen flex w-full max-w-[100vw] overflow-x-hidden">
+    <div id="sidebar-slot"></div>
+
+    <div class="flex-1 min-h-screen w-full max-w-full overflow-x-hidden">
+      <div id="navbar-slot"></div>
+
+      <main class="p-4 md:p-6 w-full max-w-[100%] overflow-x-hidden">
+        <div class="max-w-3xl mx-auto bg-white dark:bg-gray-900 rounded-xl shadow p-6">
+          <h2 class="text-2xl font-bold mb-6">Settings</h2>
+
+          <form class="space-y-5">
+            <div>
+              <label class="block mb-2 text-sm font-medium">Full Name</label>
+              <input type="text" value="Eman Fatima" placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none" />
+            </div>
+
+            <div>
+              <label class="block mb-2 text-sm font-medium">Email</label>
+              <input type="email" value="eman@email.com" placeholder="Enter your email" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none" />
+            </div>
+
+            <div>
+              <label class="block mb-2 text-sm font-medium">Password</label>
+              <input type="password" placeholder="New password" class="w-full px-4 py-3 rounded-xl bg-gray-100 dark:bg-gray-800 outline-none" />
+            </div>
+
+            <div class="flex items-center justify-between bg-gray-50 dark:bg-gray-800 rounded-xl p-4">
+              <div>
+                <h3 class="font-semibold">Dark Mode</h3>
+                <p class="text-sm text-gray-500">Enable or disable the dark theme.</p>
+              </div>
+              <button type="button" id="themeToggle" class="px-4 py-2 rounded-lg bg-indigo-600 text-white">
+                Toggle
+              </button>
+            </div>
+
+            <div class="flex justify-end gap-3">
+              <button type="button" class="px-5 py-3 rounded-xl bg-gray-200 dark:bg-gray-700">Cancel</button>
+              <button type="submit" class="px-5 py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-500 text-white">
+                Save Changes
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <div id="modal-slot"></div>
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
